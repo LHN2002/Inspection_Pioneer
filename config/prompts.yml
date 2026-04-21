@@ -1,0 +1,4 @@
+report_prompt_path: prompts/report_prompt.txt
+vision_prompt_path: prompts/vision_prompt.txt
+vision_detailed_prompt_path: prompts/vision_detailed_prompt.txt
+rag_summarize_prompt_path: prompts/prompt.txt

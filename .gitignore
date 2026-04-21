@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data (不要上传!)
+data/
+logs/
+
+# Dependencies
+nextjs-app/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Database
+*.db
+*.sqlite
+
+# Model files
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Next.js
+nextjs-app/.next/
+nextjs-app/out/
+
+# Chroma DB
+chroma_db/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

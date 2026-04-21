@@ -1,0 +1,11 @@
+external_data_path: data/external/records.csv
+chat_model_name: qwen-vl-max
+embedding_model_name: text-embedding-v4
+
+# VLM视觉异常检测配置
+vlm_model_name: qwen-vl-max
+
+vision_mode: quick  # quick: 快速检测, detailed: 详细报告, batch: 批量检测
+
+# 请替换为你自己的 API Key
+dashscope_api_key: YOUR_API_KEY_HERE
